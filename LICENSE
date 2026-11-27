@@ -1,0 +1,40 @@
+ScafVPA: Licensing and scope
+
+Original contributions
+
+Unless a file or portion is identified as third-party material or otherwise
+subject to separate terms, the original contributions to ScafVPA are licensed
+by their respective copyright holders under the Creative Commons
+Attribution-NonCommercial 4.0 International Public License (CC BY-NC 4.0),
+solely to the extent those holders have authority to grant such rights.
+
+License identifier: CC-BY-NC-4.0
+Full legal text: licenses/FlowMM-LICENSE.md
+Canonical legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Third-party material
+
+Third-party code, including portions adapted from upstream research projects,
+remains subject to the applicable upstream licenses and copyright notices.
+See THIRD_PARTY_NOTICES.md and the licenses/ directory. This repository-level
+notice does not replace those licenses, impose additional restrictions on
+third-party material, or grant permissions beyond those available from its
+respective copyright holders. Independently licensed portions retain their
+applicable terms. Where a third-party license requires an adaptation to be
+shared under specified terms, those requirements must be respected.
+
+Data and model artifacts
+
+No license for third-party datasets, pretrained model weights, tokenizers,
+external services, or other independently licensed resources is granted by
+this notice. Their applicable licenses and access terms govern their use.
+Any subsequently distributed dataset or model artifact must have its own
+clear licensing notice. The software license does not grant patent or
+trademark rights beyond its terms.
+
+Attribution and warranty
+
+Retain applicable copyright, license and attribution notices and indicate
+modifications as required by the corresponding license. The warranties,
+limitations of liability, and other terms are those stated in the relevant
+licenses. No endorsement by upstream authors or institutions is implied.
